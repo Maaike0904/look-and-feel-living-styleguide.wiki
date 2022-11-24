@@ -9,8 +9,18 @@ Ook hebben we een takenverdeling gemaakt, waar iedereen het mee eens was.
 
 ## Ontwerpen ✏️
 We hadden bedacht hoe we dit het best konden indelen. 
-Eerst dachten we aan een paar plaatjes met de kopjes eronder, zo zou het beeld toch goed vullend zijn en interessant om naar te kijken. Dit bleek echter geen goed idee, omdat we niet bij elk kopje een passende afbeelding zouden kunnen vinden. Dit was de schets die bij dit idee hoorde:
+Eerst dachten we aan een paar plaatjes met de kopjes eronder, zo zou het beeld toch goed vullend zijn en interessant om naar te kijken. Dit bleek echter geen goed idee, omdat we niet bij elk kopje een passende afbeelding zouden kunnen vinden. We hebben een paar schetsen gemaakt.
 
+<img width="439" alt="Schermafbeelding 2022-11-24 om 13 29 41" src="https://user-images.githubusercontent.com/112861144/203785288-5060269c-6c5c-4ba4-981f-f279c2c1603e.png">
+<img width="443" alt="Schermafbeelding 2022-11-24 om 13 29 57" src="https://user-images.githubusercontent.com/112861144/203785312-0d9e7039-1e60-497e-9b4a-b60a1fb18573.png">
+<img width="445" alt="Schermafbeelding 2022-11-24 om 13 30 07" src="https://user-images.githubusercontent.com/112861144/203785317-557cf531-b878-4985-84b3-a382c63bd127.png">
+<img width="440" alt="Schermafbeelding 2022-11-24 om 13 30 16" src="https://user-images.githubusercontent.com/112861144/203785320-04413f59-6f40-4361-bb37-a42bac251fe4.png">
+
+Toen kwam Nazneen met haar website die ze tijdens de 1e sprint voor vini mini had gemaakt. We hadden besloten dat we deze opzet goed konden gebruiken. Zo hoefden we niet alles van begin af aan op te bouwen. Dit was de menu die we hadden gebruikt:
+<br><img width="345" alt="Schermafbeelding 2022-11-24 om 13 33 50" src="https://user-images.githubusercontent.com/112861144/203785851-96c35f32-55dd-41b1-a7ee-3fb8196bfd0c.png">
+
+Daar heb ik ook een globale schets bij gemaakt.
+<br>![WhatsApp Image 2022-11-19 at 12 58 20 (1)](https://user-images.githubusercontent.com/112861144/203785980-440faee1-8758-4d2d-befa-dfb3e60aad91.jpeg)
 
 
 ## Bouwen 🏗️

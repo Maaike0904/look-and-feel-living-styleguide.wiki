@@ -65,5 +65,8 @@ Alle subkopjes zijn altijd een H2 en de titel is altijd een H1. Mocht er nog een
 <img width="278" alt="Schermafbeelding 2022-11-24 om 14 00 29" src="https://user-images.githubusercontent.com/112861144/203790791-36ba8098-93ae-43e5-b335-71e2d6fdee27.png">
 <img width="289" alt="Schermafbeelding 2022-11-24 om 14 00 49" src="https://user-images.githubusercontent.com/112861144/203790794-214f2366-a451-40f9-85e1-4edceaec3913.png">
 
-## Integreren 
+## Integreren 🖊️ 
+Ik heb samen met Nazneen alle pagina's goed aan elkaar gekoppeld. Ook hebben we gecheckt of alle H1, H2, lijsten, image classes etcetera goed stonden. Daarna hebben we alles gepullt en gepushed. Hier hebben we een link van gemaakt. Bekijk de pagina ✨ [hier](http://living-styleguide-vinimini.student.fdnd.nl/) ✨ .
+
 ## Testen 🧪
+Toen we de 

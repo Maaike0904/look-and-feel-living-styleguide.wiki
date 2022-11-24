@@ -28,8 +28,10 @@ Ik ben samen met Nazneen aan de slag gegaan met de landingspagina en een basis p
 De _**landingspagina**_ is zo geworden:
 <br><img width="1392" alt="Schermafbeelding 2022-11-24 om 13 37 50" src="https://user-images.githubusercontent.com/112861144/203786802-34d777e4-3d7a-431a-bf59-f48d43d492f7.png">
 De HTML van deze pagina ziet er als volgt uit:
-<br><img width="611" alt="Schermafbeelding 2022-11-24 om 13 41 28" src="https://user-images.githubusercontent.com/112861144/203787139-d5be4c3b-2733-4981-83be-27ce4580cf92.png">
-<img width="513" alt="Schermafbeelding 2022-11-24 om 13 41 40" src="https://user-images.githubusercontent.com/112861144/203787171-09254009-2881-4e45-9c89-6b0899b72d5c.png">
+<br><img width="611" alt="Schermafbeelding 2022-11-24 om 13 41 28" src="https://user-images.githubusercontent.com/112861144/203787139-d5be4c3b-2733-4981-83be-27ce4580cf92.png"> 
+<br>Het bestand bestaat uit een linkje naar de CSS en een linkje naar het font
+<br><img width="513" alt="Schermafbeelding 2022-11-24 om 13 41 40" src="https://user-images.githubusercontent.com/112861144/203787171-09254009-2881-4e45-9c89-6b0899b72d5c.png">
+<br>De navigatie bestaat uit een unordered list met daarin een ordered list
 
 
 De opzetpagina (logo) is zo geworden:

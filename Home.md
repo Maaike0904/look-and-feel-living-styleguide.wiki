@@ -58,8 +58,12 @@ We hebben voor de images ook een _**media query**_ toegevoegd. Bij een schermbre
 Als er waardes worden benoemd wordt dit benadrukt door het dik gedrukt (strong) en schuin (em) te maken.
 <br><img width="692" alt="Schermafbeelding 2022-11-24 om 13 57 06" src="https://user-images.githubusercontent.com/112861144/203790164-c7fd9df5-53ff-456c-b113-489a97ff4cb3.png">
 
-
-
+Alle subkopjes zijn altijd een H2 en de titel is altijd een H1. Mocht er nog een kopje zijn onder de H2, wordt dit een H3 etc. Alle andere tekst is gewoon een p.
+<img width="768" alt="Schermafbeelding 2022-11-24 om 13 59 14" src="https://user-images.githubusercontent.com/112861144/203790556-848c5cb3-70a7-4ce1-a133-8961a4fcbe04.png">
+<br><img width="294" alt="Schermafbeelding 2022-11-24 om 14 00 18" src="https://user-images.githubusercontent.com/112861144/203790782-d35d757f-99ea-47f3-bd8b-d1c942bf24d4.png">
+<img width="289" alt="Schermafbeelding 2022-11-24 om 14 00 23" src="https://user-images.githubusercontent.com/112861144/203790789-89ddec2b-0210-4533-bf25-564dd1a9131e.png">
+<img width="278" alt="Schermafbeelding 2022-11-24 om 14 00 29" src="https://user-images.githubusercontent.com/112861144/203790791-36ba8098-93ae-43e5-b335-71e2d6fdee27.png">
+<img width="289" alt="Schermafbeelding 2022-11-24 om 14 00 49" src="https://user-images.githubusercontent.com/112861144/203790794-214f2366-a451-40f9-85e1-4edceaec3913.png">
 
 ## Integreren 
 ## Testen 🧪

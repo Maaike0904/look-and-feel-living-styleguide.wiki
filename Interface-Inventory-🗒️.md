@@ -59,6 +59,3 @@ Hieronder licht ik ieder onderdeel van het Miro bord verder uit.
 ## Logo 🥜 
 <img width="433" alt="Schermafbeelding 2022-11-24 om 14 21 06" src="https://user-images.githubusercontent.com/112861144/203795634-aa76fddc-416a-497e-86b8-b0a367f26674.png">
 <br>Het logo van Vini Mini bestaat uit een icoon van een pinda en een ei. Er zijn 2 verschillende lettertypes gebruikt. De kleur van 'Mini' zou misschien aangepast moeten worden omdat hier het kleurcontrast niet goed genoeg is met de witte achtergrond. Ook is er een regel over de witruimte dat om het logo minimaal een logogrootte aan witruimte moet zijn.
-
-
-

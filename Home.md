@@ -53,8 +53,10 @@ Hierna volgt de _**inhoud**_ van de pagina:
 <img width="575" alt="Schermafbeelding 2022-11-24 om 13 50 59" src="https://user-images.githubusercontent.com/112861144/203789352-1f804e61-a789-4bf7-ac93-bbcd33e4512e.png"><img width="136" alt="Schermafbeelding 2022-11-24 om 13 52 58" src="https://user-images.githubusercontent.com/112861144/203789356-3811888c-64c7-4e6a-afb3-6e4a00e4f812.png">
 
 We hebben voor de images ook een _**media query**_ toegevoegd. Bij een schermbreedte van 1190 pixels wordt de afbeelding 200 pixels breed.
-<img width="320" alt="Schermafbeelding 2022-11-24 om 13 54 28" src="https://user-images.githubusercontent.com/112861144/203789646-af87d2f6-072e-4a31-9d65-6b2ba62ccbf2.png"><img width="110" alt="Schermafbeelding 2022-11-24 om 13 54 17" src="https://user-images.githubusercontent.com/112861144/203789633-38f9c435-82f0-426e-aff8-de7bfddba1ad.png">
+<br><img width="320" alt="Schermafbeelding 2022-11-24 om 13 54 28" src="https://user-images.githubusercontent.com/112861144/203789646-af87d2f6-072e-4a31-9d65-6b2ba62ccbf2.png"><img width="110" alt="Schermafbeelding 2022-11-24 om 13 54 17" src="https://user-images.githubusercontent.com/112861144/203789633-38f9c435-82f0-426e-aff8-de7bfddba1ad.png">
 
+Als er waardes worden benoemd wordt dit benadrukt door het dik gedrukt (strong) en schuin (em) te maken.
+<br><img width="692" alt="Schermafbeelding 2022-11-24 om 13 57 06" src="https://user-images.githubusercontent.com/112861144/203790164-c7fd9df5-53ff-456c-b113-489a97ff4cb3.png">
 
 
 

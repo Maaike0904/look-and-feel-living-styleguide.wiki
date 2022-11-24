@@ -39,6 +39,25 @@ De HTML van deze pagina ziet er als volgt uit:
 De opzetpagina (logo) is zo geworden:
 <br><img width="1397" alt="Schermafbeelding 2022-11-24 om 13 38 22" src="https://user-images.githubusercontent.com/112861144/203786763-65b6596c-96e4-4541-82c5-c9aa7052407d.png">
 
+Iedere pagina is opgebouwd uit dezelfde basis:
+<br><img width="617" alt="Schermafbeelding 2022-11-24 om 13 46 17" src="https://user-images.githubusercontent.com/112861144/203788076-6124f9ea-42fe-41d5-9085-b1f6b31104c2.png">
+<br>Dit zijn namelijk de standaard linkjes naar de css, het font, etc. en de navigatie.
+Hierna komt nog een stuk Javascript (in ieder bestand hetzelfde)
+<br><img width="752" alt="Schermafbeelding 2022-11-24 om 13 47 54" src="https://user-images.githubusercontent.com/112861144/203788398-cd2e2b87-5a35-44c4-bc6a-28f499902eaa.png">
+
+Hierna volgt de _**inhoud**_ van de pagina:
+<br><img width="828" alt="Schermafbeelding 2022-11-24 om 13 48 55" src="https://user-images.githubusercontent.com/112861144/203788516-4b26b62f-06fb-4d9c-9b06-65b75ef4ad19.png">
+<br>We hebben boven ieder stukje code tekst gezet waar de code voor is zodat daar geen onduidelijkheid in is. Alle lijsten zijn opgebouwd vanuit een unordered list met daarin ordered lists.
+
+<br>Alle images moeten worden verbonden met dezelfde class, deze heeft in de CSS namelijk de juiste basisinstellingen. De breedte en de padding zijn dan bij alle afbeeldingen gelijk.
+<img width="575" alt="Schermafbeelding 2022-11-24 om 13 50 59" src="https://user-images.githubusercontent.com/112861144/203789352-1f804e61-a789-4bf7-ac93-bbcd33e4512e.png"><img width="136" alt="Schermafbeelding 2022-11-24 om 13 52 58" src="https://user-images.githubusercontent.com/112861144/203789356-3811888c-64c7-4e6a-afb3-6e4a00e4f812.png">
+
+We hebben voor de images ook een _**media query**_ toegevoegd. Bij een schermbreedte van 1190 pixels wordt de afbeelding 200 pixels breed.
+<img width="320" alt="Schermafbeelding 2022-11-24 om 13 54 28" src="https://user-images.githubusercontent.com/112861144/203789646-af87d2f6-072e-4a31-9d65-6b2ba62ccbf2.png"><img width="110" alt="Schermafbeelding 2022-11-24 om 13 54 17" src="https://user-images.githubusercontent.com/112861144/203789633-38f9c435-82f0-426e-aff8-de7bfddba1ad.png">
+
+
+
+
 
 ## Integreren 
 ## Testen 🧪

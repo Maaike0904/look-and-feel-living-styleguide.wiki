@@ -23,7 +23,18 @@ Daar heb ik ook een globale schets bij gemaakt.
 <br>![WhatsApp Image 2022-11-19 at 12 58 20 (1)](https://user-images.githubusercontent.com/112861144/203785980-440faee1-8758-4d2d-befa-dfb3e60aad91.jpeg)
 
 ## Bouwen 🏗️
-Ik ben samen met Nazneen aan de slag gegaan met de landingspagina en een basis pagina, zodat iedereen die daarna als een soort template in kon vullen.
+Ik ben samen met Nazneen aan de slag gegaan met de landingspagina en een basis pagina, zodat iedereen die daarna als een soort template in kon vullen. We hebben ervoor gekozen om 1 css bestand te gebruiken zodat de styling hetzelfde blijft en alle instellingen op alle pagina's.
+
+De _**landingspagina**_ is zo geworden:
+<br><img width="1392" alt="Schermafbeelding 2022-11-24 om 13 37 50" src="https://user-images.githubusercontent.com/112861144/203786802-34d777e4-3d7a-431a-bf59-f48d43d492f7.png">
+De HTML van deze pagina ziet er als volgt uit:
+<br><img width="611" alt="Schermafbeelding 2022-11-24 om 13 41 28" src="https://user-images.githubusercontent.com/112861144/203787139-d5be4c3b-2733-4981-83be-27ce4580cf92.png">
+<img width="513" alt="Schermafbeelding 2022-11-24 om 13 41 40" src="https://user-images.githubusercontent.com/112861144/203787171-09254009-2881-4e45-9c89-6b0899b72d5c.png">
+
+
+De opzetpagina (logo) is zo geworden:
+<br><img width="1397" alt="Schermafbeelding 2022-11-24 om 13 38 22" src="https://user-images.githubusercontent.com/112861144/203786763-65b6596c-96e4-4541-82c5-c9aa7052407d.png">
+
 
 ## Integreren 
 ## Testen 🧪

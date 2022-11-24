@@ -69,7 +69,7 @@ Alle subkopjes zijn altijd een H2 en de titel is altijd een H1. Mocht er nog een
 Ik heb samen met Nazneen alle pagina's goed aan elkaar gekoppeld. Ook hebben we gecheckt of alle H1, H2, lijsten, image classes etcetera goed stonden. Daarna hebben we alles gepullt en gepushed. Hier hebben we een link van gemaakt. Bekijk de pagina ✨ [hier](http://living-styleguide-vinimini.student.fdnd.nl/) ✨ .
 
 ## Testen 🧪
-De website staat online en is getest door tweedejaars en een docent. Hier hebben we verschillende issues op gekregen.
+De website staat online en is getest door tweedejaars en een docent. Hier hebben we verschillende _**issues**_ op gekregen waar we weer mee verder kunnen:
 <br><img width="1208" alt="Schermafbeelding 2022-11-24 om 14 09 05" src="https://user-images.githubusercontent.com/112861144/203792291-b37fc268-cacf-4ca3-8e77-6aa33c29a2ef.png">
 <img width="1209" alt="Schermafbeelding 2022-11-24 om 14 09 23" src="https://user-images.githubusercontent.com/112861144/203792294-79aed98b-88d7-433f-9fea-2a99c8bed7fe.png">
 

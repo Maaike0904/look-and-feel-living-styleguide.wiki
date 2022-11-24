@@ -22,8 +22,8 @@ Toen kwam Nazneen met haar website die ze tijdens de 1e sprint voor vini mini ha
 Daar heb ik ook een globale schets bij gemaakt.
 <br>![WhatsApp Image 2022-11-19 at 12 58 20 (1)](https://user-images.githubusercontent.com/112861144/203785980-440faee1-8758-4d2d-befa-dfb3e60aad91.jpeg)
 
-
 ## Bouwen 🏗️
+Ik ben samen met Nazneen aan de slag gegaan met de landingspagina en een basis pagina, zodat iedereen die daarna als een soort template in kon vullen.
 
 ## Integreren 
 ## Testen 🧪
